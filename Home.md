@@ -4,8 +4,8 @@ This wiki contains information on how members of the Flow team or individuals in
 
 Content:
 
-* [pep8](pep8.md)
-* [Documentation](Documentation.md)
-* [Writing Unit Tests](Writing-Unit-Tests.md)
-* [Pull Requests](Pull-Requests.md)
-* [Writing Tutorials](Writing-Tutorials.md)
+* [pep8](https://github.com/flow-project/flow/wiki/pep8)
+* [Documentation](https://github.com/flow-project/flow/wiki/Documentation)
+* [Writing Unit Tests](https://github.com/flow-project/flow/wiki/Writing-Unit-Tests)
+* [Pull Requests](https://github.com/flow-project/flow/wiki/Pull-Requests)
+* [Writing Tutorials](https://github.com/flow-project/flow/wiki/Writing-Tutorials)
